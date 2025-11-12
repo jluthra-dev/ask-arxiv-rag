@@ -1,0 +1,21 @@
+# Core
+numpy
+pandas
+tqdm
+fastapi
+uvicorn
+
+# Hugging Face and embeddings
+datasets
+sentence-transformers
+arxiv
+
+# Vector search
+faiss-cpu
+
+# Text generation
+transformers
+torch
+
+# UI
+streamlit
